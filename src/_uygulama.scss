@@ -1,0 +1,303 @@
+.header-container {
+  transition: all 0.3s ease;
+  padding: 10px 22px;
+}
+
+.light-theme {
+  background-color: #feb200;
+  color: #af2121;
+}
+
+.dark-theme {
+  background-color: #1a1a1a;
+  color: #ffffff;
+}
+
+.logo {
+  width: 80px;
+  height: auto;
+  object-fit: contain;
+  margin-right: 8px;
+}
+
+.logotitle {
+  display: inline-block;
+  font-size: 35px;
+  font-weight: 700;
+  color: inherit;
+}
+
+.inputHomepage {
+  border: none;
+  padding: 8px 14px;
+  background-color: #ffffff;
+  border-bottom: 2px solid #cddc39;
+  border-radius: 6px;
+  outline: none;
+  font-size: 0.95rem;
+  margin-right: 18px;
+  width: 220px;
+  transition: all 0.2s ease;
+}
+
+.inputHomepage:focus {
+  border-color: #a4b400;
+  box-shadow: 0 0 6px rgba(164, 180, 0, 0.3);
+}
+
+.icon {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  font-size: 30px;
+  color: inherit;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.icon:hover {
+  transform: scale(1.1);
+  color: #fff;
+}
+
+.product-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+  margin-top: 30px;
+}
+
+.product-card {
+  background: #fff3f3;
+  border: 1px solid #851515;
+  border-radius: 10px;
+  width: 200px;
+  padding: 6px;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(255, 0, 0, 0.1);
+  transition: transform 0.3s;
+  font-size: 15px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+}
+
+.product-card img {
+  width: 100%;
+  height: 150px;
+  object-fit: contain;
+  border-radius: 6px;
+}
+.buttonProduct{
+    border: none;
+    border-radius: 5px;
+    font-size: 15px;
+    background: #012275;
+    width: 160px;
+    height: 55px;
+    color: white;
+}
+.button-detail{
+    border: none;
+    padding: 10px;
+    border-radius: 5px;
+    background-color: lightblue;
+}
+.button-detail:hover{
+    cursor: pointer;
+    background-color: #012275;
+    color: white;
+    transition: transform 0.10s;
+
+}
+
+.loading-overlay {
+  position: fixed;               /* tüm ekranı kaplasın */
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(0, 0, 0, 0.4); /* sayfayı karartır */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;                 /* her şeyin üstünde */
+}
+
+.spinner {
+  width: 70px;
+  height: 70px;
+  border: 6px solid #f3f3f3;
+  border-top: 6px solid #ff9900; /* turuncu renk */
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin-bottom: 16px;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.loading-text {
+  color: #ffffff;
+  font-size: 50px;
+  font-weight: bold;
+  text-shadow: 0 0 6px rgba(38, 11, 11, 0.5);
+}
+
+.back{
+  border: none;
+    padding: 10px;
+    border-radius: 5px;
+    height: 55px;
+    margin-bottom: 25px;
+    background-color: rgb(230, 220, 173);
+}
+.back:hover{
+   transform: scale(1.1);
+  color: #fff;
+}
+
+.detailtable{
+  width: 220px;
+  height: 250px;
+  text-align: center;
+  font-size: 15px;
+  margin-left: 20px;
+  padding: 20px;
+  background-color: #f2bebe;
+}
+.detailtable:hover{
+
+background-color: #ffffff;}
+
+.detailPrice{
+  padding: 0px;
+  font-size: 30px;
+  width: 150px;
+  height: 60px;
+  border:none;
+  border-radius: 5px;
+  margin-left: 30px;
+
+}
+
+.detailPrice:hover{
+  color: #af2121;
+  
+}
+
+.ikonlar{
+  margin-left: 20px;
+  font-size: 40px;
+  padding-bottom: 20px;
+}
+
+
+.cart {
+  margin-top: 30px;
+  background: #f4f4f4;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.cart-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 
+  8px 0;
+}
+.cart-wrapper {
+  position: relative;
+  display: inline-flex;
+}
+
+.cart-icon {
+  font-size: 38px;
+  color: #444;
+  background: none;
+  border: none;
+  cursor: pointer;
+  filter: drop-shadow(0 1px 2px rgba(0,0,0,0.2)); /* 🔹 hafif gölge efekti */
+}
+
+.cart-badge {
+  position: absolute;
+  top: -6px;
+  right: -8px;
+  background-color: #ff2e2e;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 600;
+  border-radius: 50%;
+  width: 18px;
+  height: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1.5px solid #fff; /* 🔹 beyaz halka efekti */
+}
+
+.cart-container {
+  max-width: 900px;
+  margin: 40px auto;
+  background: #fff6e6;
+  border-radius: 12px;
+  padding: 25px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.cart-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: center;
+}
+
+.cart-table th {
+  background-color: #ffd36b;
+  padding: 10px;
+}
+
+.cart-table td {
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+}
+
+.cart-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 20px;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  border-radius: 6px;
+  padding: 6px 10px;
+  font-weight: 600;
+}
+
+.delete-btn {
+  background: #ff5c5c;
+  color: white;
+}
+
+.clear-btn {
+  background: #ffcc00;
+}
+
+.back {
+  background: #a4b400;
+  color: white;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
